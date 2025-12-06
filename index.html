@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CollegeConnect – Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-body">
+    <div class="login-container">
+    <div class="login-left">
+      <h1>CollegeConnect</h1>
+      <p>Private community for our three campuses.</p>
+      <ul>
+        <li>Share posts & projects</li>
+        <li>Connect with teachers across campuses</li>
+        <li>Track attendance & syllabus progress</li>
+      </ul>
+    </div>
+
+    <div class="login-right">
+      <h2>Login</h2>
+      <form action="home.html">
+        <label>Student Email / ID</label>
+        <input type="text" placeholder="23CSE001@college.edu" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="••••••••" required />
+
+        <label>Campus</label>
+        <select required>
+          <option value="">Select campus</option>
+          <option>IST bangalore</option>
+          <option>IST Pune </option>
+          <option>IST hyderabad</option>
+        </select>
+
+        <p class="note">
+          * Only verified college students can log in. (In prototype, this is just a UI.)
+        </p>
+
+        <button type="submit">Continue</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
