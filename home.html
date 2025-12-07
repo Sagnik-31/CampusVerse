@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CollegeConnect – Feed</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body">
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="logo">CollegeConnect</span>
+      <span class="campus-tag">Main Campus</span>
+    </div>
+    <div class="nav-center">
+      <input type="text" placeholder="Search people, projects, posts..." />
+    </div>
+    <div class="nav-right">
+      <a href="home.html">Home</a>
+      <a href="messages.html">Messages</a>
+      <a href="#">Notifications</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar-left">
+      <h3>Your Overview</h3>
+      <div class="card">
+        <p><strong>Name:</strong> Sagnik Ghosh</p>
+        <p><strong>Branch:</strong> CSE 2nd Year</p>
+        <p><strong>Attendance:</strong> 87%</p>
+      </div>
+
+      <h3>Campus</h3>
+      <div class="card">
+        <label><input type="radio" name="campus" checked /> IST Bangalore</label>
+        <label><input type="radio" name="campus" />IST Pune</label>
+        <label><input type="radio" name="campus" /> IST Hyderabad</label>
+      </div>
+
+      <h3>Syllabus Progress</h3>
+      <div class="card">
+        <p>DSA: 6 / 10 units completed</p>
+        <div class="progress-bar"><div style="width:60%"></div></div>
+
+        <p>DBMS: 4 / 8 units completed</p>
+        <div class="progress-bar"><div style="width:50%"></div></div>
+
+        <p>OS: 2 / 6 units completed</p>
+        <div class="progress-bar"><div style="width:30%"></div></div>
+      </div>
+    </aside>
+
+    <!-- Center Feed -->
+    <section class="feed">
+      <div class="card create-post">
+        <textarea placeholder="Share an update or project…"></textarea>
+        <button>Post (Prototype)</button>
+      </div>
+
+      <!-- Example Post 1 -->
+      <article class="card post">
+        <div class="post-header">
+          <div>
+            <strong>Riya Sharma</strong>
+            <span> • Tech Campus • 3rd Year CSE</span>
+          </div>
+          <span class="post-time">2h ago</span>
+        </div>
+        <p class="post-text">
+          Just deployed our <strong>Face Recognition Attendance System</strong> for the AI lab 🤖
+          Looking for contributors from other campuses!
+        </p>
+        <div class="post-tags">
+          <span>#Project</span><span>#AI</span><span>#OpenToCollaborate</span>
+        </div>
+        <div class="post-footer">
+          <span>❤️ 32</span>
+          <span>💬 8</span>
+          <span>🔁 Share</span>
+        </div>
+      </article>
+
+      <!-- Example Post 2 -->
+      <article class="card post">
+        <div class="post-header">
+          <div>
+            <strong>Prof. Verma</strong>
+            <span> • Main Campus • DBMS</span>
+          </div>
+          <span class="post-time">5h ago</span>
+        </div>
+        <p class="post-text">
+          Reminder: <strong>DBMS Midterm</strong> for all three campuses on
+          <strong>10th Dec</strong>. Syllabus: Units 1–4. Mock questions will be posted tomorrow.
+        </p>
+        <div class="post-tags">
+          <span>#Announcement</span><span>#DBMS</span>
+        </div>
+        <div class="post-footer">
+          <span>📌 Pinned</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-right">
+      <h3>Upcoming Events</h3>
+      <div class="card">
+        <p><strong>Hackathon 2025</strong></p>
+        <p>All campuses • 14–15 Dec</p>
+        <p>Theme: AI for Campus Life</p>
+      </div>
+
+      <div class="card">
+        <p><strong>Web Dev Workshop</strong></p>
+        <p>City Campus • 8 Dec</p>
+        <p>Speaker: Alumni @ Microsoft</p>
+      </div>
+
+      <h3>Teachers You Can DM</h3>
+      <div class="card">
+        <p><strong>Prof. Mehta</strong> – OS (Tech Campus)</p>
+        <button>Message</button>
+      </div>
+      <div class="card">
+        <p><strong>Prof. Sen</strong> – DSA (Main Campus)</p>
+        <button>Message</button>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
