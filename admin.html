@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CampusConnect – Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body">
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="logo">CampusConnect</span>
+      <span class="campus-tag">Admin</span>
+    </div>
+    <div class="nav-center">
+      <input type="text" placeholder="Search students, courses..." />
+    </div>
+    <div class="nav-right">
+      <a href="home.html">Home</a>
+      <a href="messages.html">Messages</a>
+      <a href="admin.html" class="active">Admin</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </header>
+
+  <!-- Admin Layout -->
+  <main class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar-left">
+      <h3>Admin Filters</h3>
+      <div class="card">
+        <label class="field-label">Campus</label>
+        <select class="field-input">
+          <option>All Campuses</option>
+          <option>Main Campus</option>
+          <option>City Campus</option>
+          <option>Tech Campus</option>
+        </select>
+
+        <label class="field-label">Year</label>
+        <select class="field-input">
+          <option>All Years</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+          <option>4th Year</option>
+        </select>
+
+        <label class="field-label">Attendance Status</label>
+        <select class="field-input">
+          <option>All</option>
+          <option>Below 75%</option>
+          <option>75–85%</option>
+          <option>Above 85%</option>
+        </select>
+      </div>
+
+      <h3>Quick Views</h3>
+      <div class="card">
+        <ul class="compact-list">
+          <li>Low attendance students</li>
+          <li>Top project contributors</li>
+          <li>Students without LinkedIn</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Admin Main -->
+    <section class="admin-main">
+      <div class="card admin-header">
+        <div>
+          <h2>Admin Dashboard</h2>
+          <p class="muted">
+            View students across campuses, send announcements, and track syllabus status.
+          </p>
+        </div>
+        <div class="admin-header-actions">
+          <button type="button" class="btn-secondary">Export (Prototype)</button>
+          <button type="button" class="btn-primary">Send Announcement</button>
+        </div>
+      </div>
+
+      <div class="card admin-announcement">
+        <h3>New Announcement</h3>
+        <label class="field-label">Target Audience</label>
+        <select class="field-input">
+          <option>All Campuses • All Years</option>
+          <option>Main Campus • CSE 2nd Year</option>
+          <option>Tech Campus • 3rd Year</option>
+        </select>
+
+        <label class="field-label">Message</label>
+        <textarea class="field-input textarea" rows="3"
+          placeholder="e.g. DBMS midterm for all campuses on 10th Dec. Syllabus: Units 1–4."></textarea>
+
+        <button type="button" class="btn-primary btn-small">
+          Post Announcement (Prototype)
+        </button>
+      </div>
+
+      <div class="card admin-table-wrapper">
+        <div class="admin-table-header">
+          <h3>Students Overview</h3>
+          <p class="muted">Sample data for prototype</p>
+        </div>
+        <div class="admin-table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Roll</th>
+                <th>Branch</th>
+                <th>Year</th>
+                <th>Campus</th>
+                <th>Attendance</th>
+                <th>Projects</th>
+                <th>Contact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sagnik Ghosh</td>
+                <td>23CSE001</td>
+                <td>CSE</td>
+                <td>2nd</td>
+                <td>Main</td>
+                <td>87%</td>
+                <td>CampusConnect, Fest Website</td>
+                <td><span class="table-link">Message</span></td>
+              </tr>
+              <tr>
+                <td>Riya Sharma</td>
+                <td>22CSE045</td>
+                <td>CSE</td>
+                <td>3rd</td>
+                <td>Tech</td>
+                <td>91%</td>
+                <td>AI Attendance System</td>
+                <td><span class="table-link">Message</span></td>
+              </tr>
+              <tr>
+                <td>Arjun Patel</td>
+                <td>21ECE012</td>
+                <td>ECE</td>
+                <td>4th</td>
+                <td>City</td>
+                <td>72%</td>
+                <td>IoT Lab Monitor</td>
+                <td><span class="table-link">Message</span></td>
+              </tr>
+              <tr>
+                <td>Priya Nair</td>
+                <td>23CSE021</td>
+                <td>CSE</td>
+                <td>2nd</td>
+                <td>Main</td>
+                <td>79%</td>
+                <td>DSA Tracker</td>
+                <td><span class="table-link">Message</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-right">
+      <h3>Overall Stats</h3>
+      <div class="card">
+        <p><strong>Total Students:</strong> 1,200</p>
+        <p><strong>Campuses:</strong> 3</p>
+        <p><strong>Average Attendance:</strong> 82%</p>
+      </div>
+
+      <div class="card">
+        <h3>Syllabus Completion</h3>
+        <p>Main Campus – 60%</p>
+        <div class="progress-bar"><div class="progress-fill main-campus"></div></div>
+        <p>City Campus – 55%</p>
+        <div class="progress-bar"><div class="progress-fill city-campus"></div></div>
+        <p>Tech Campus – 62%</p>
+        <div class="progress-bar"><div class="progress-fill tech-campus"></div></div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

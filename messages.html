@@ -2,131 +2,143 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Fusion – Messages</title>
+  <title>CampusConnect – Messages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="app-body">
-
   <!-- Navbar -->
   <header class="navbar">
     <div class="nav-left">
-      <span class="logo">CollegeConnect</span>
+      <span class="logo">CampusConnect</span>
       <span class="campus-tag">Main Campus</span>
     </div>
-
     <div class="nav-center">
       <input type="text" placeholder="Search chats..." />
     </div>
-
     <div class="nav-right">
       <a href="home.html">Home</a>
-      <a href="messages.html" class="active-nav">Messages</a>
-      <a href="#">Notifications</a>
+      <a href="messages.html" class="active">Messages</a>
+      <a href="admin.html">Admin</a>
       <a href="profile.html">Profile</a>
     </div>
   </header>
 
-  <main class="layout">
-
+  <!-- Messages Layout -->
+  <main class="messages-layout">
     <!-- Chat List -->
-    <aside class="sidebar-left">
-      <h3>Chats</h3>
+    <aside class="messages-sidebar">
       <div class="card">
-        <input class="chat-search" type="text" placeholder="Search by name..." />
-      </div>
+        <h3>Chats</h3>
+        <div class="chat-list">
+          <div class="chat-item active">
+            <div class="avatar-circle small">PV</div>
+            <div class="chat-info">
+              <p class="chat-name">Prof. Verma</p>
+              <p class="chat-snippet">Please submit your DBMS ERD by...</p>
+            </div>
+            <span class="chat-time">2m</span>
+          </div>
 
-      <div class="chat-list card">
-        <div class="chat-item active-chat">
-          <p class="chat-name"><strong>Prof. Sen</strong></p>
-          <p class="chat-preview">DSA doubts for Unit 3?</p>
-        </div>
+          <div class="chat-item">
+            <div class="avatar-circle small">RG</div>
+            <div class="chat-info">
+              <p class="chat-name">Riya (Tech Campus)</p>
+              <p class="chat-snippet">Are you joining the hackathon?</p>
+            </div>
+            <span class="chat-time">1h</span>
+          </div>
 
-        <div class="chat-item">
-          <p class="chat-name"><strong>Hackathon Team</strong></p>
-          <p class="chat-preview">Let’s finalize tech stack…</p>
-        </div>
+          <div class="chat-item">
+            <div class="avatar-circle small">HM</div>
+            <div class="chat-info">
+              <p class="chat-name">Hackathon Team</p>
+              <p class="chat-snippet">We need a UI for the landing...</p>
+            </div>
+            <span class="chat-time">3h</span>
+          </div>
 
-        <div class="chat-item">
-          <p class="chat-name"><strong>Riya Sharma</strong></p>
-          <p class="chat-preview">Can you review my idea?</p>
+          <div class="chat-item">
+            <div class="avatar-circle small">OS</div>
+            <div class="chat-info">
+              <p class="chat-name">Prof. Mehta</p>
+              <p class="chat-snippet">Tomorrow’s OS lab is shifted...</p>
+            </div>
+            <span class="chat-time">Yesterday</span>
+          </div>
         </div>
       </div>
     </aside>
 
     <!-- Chat Window -->
-    <section class="feed">
-
-      <div class="card chat-header">
-        <div>
-          <h2 class="chat-title">Chat with Prof. Sen</h2>
-          <p class="chat-subtitle">DSA Faculty • Replies within a day</p>
+    <section class="chat-window card">
+      <div class="chat-header">
+        <div class="chat-header-main">
+          <div class="avatar-circle small">PV</div>
+          <div>
+            <p class="chat-name">Prof. Verma</p>
+            <p class="chat-meta">DBMS • All Campuses</p>
+          </div>
         </div>
-
-        <p class="chat-status">Last seen 10 min ago</p>
+        <div class="chat-header-secondary">
+          <span class="chat-meta">Last seen 5m ago</span>
+        </div>
       </div>
 
-      <div class="card chat-box">
-
-        <div class="messages">
-
-          <div class="msg incoming">
-            <p class="msg-time">Yesterday • 9:32 PM</p>
-            <div class="msg-bubble incoming-bubble">
-              Hi Sagnik, please share your DSA doubts for Unit 3 here.
-            </div>
+      <div class="chat-messages">
+        <div class="message-row from-them">
+          <div class="message-bubble">
+            Hi Sagnik, please make sure you have completed
+            Units 1–3 before the midterm.
           </div>
-
-          <div class="msg outgoing">
-            <p class="msg-time">Yesterday • 9:40 PM</p>
-            <div class="msg-bubble outgoing-bubble">
-              Good evening sir! I’m confused about merge sort and recursion.
-            </div>
-          </div>
-
-          <div class="msg incoming">
-            <p class="msg-time">Yesterday • 9:45 PM</p>
-            <div class="msg-bubble incoming-bubble">
-              I’ll take a doubt session tomorrow. Also check notes on divide-and-conquer.
-            </div>
-          </div>
-
-          <div class="msg outgoing">
-            <p class="msg-time">Today • 8:05 AM</p>
-            <div class="msg-bubble outgoing-bubble">
-              Thank you sir! I’ll be there.
-            </div>
-          </div>
-
+          <span class="message-time">10:02</span>
         </div>
 
-        <!-- Input Bar -->
-        <div class="chat-input">
-          <input type="text" placeholder="Type a message…" />
-          <button class="btn-primary">Send</button>
+        <div class="message-row from-me">
+          <div class="message-bubble">
+            Yes sir, I’ve finished Units 1 &amp; 2. Unit 3 will be done by tonight.
+          </div>
+          <span class="message-time">10:05</span>
         </div>
 
+        <div class="message-row from-them">
+          <div class="message-bubble">
+            Great. Also, submit your ER diagram for the Library DB by tomorrow 8 PM.
+          </div>
+          <span class="message-time">10:07</span>
+        </div>
+
+        <div class="message-row from-me">
+          <div class="message-bubble">
+            Sure, I’ll upload it here once it’s ready.
+          </div>
+          <span class="message-time">10:08</span>
+        </div>
+      </div>
+
+      <div class="chat-input-row">
+        <input type="text" placeholder="Type a message (prototype, not functional)" />
+        <button type="button">Send</button>
       </div>
     </section>
 
-    <!-- Sidebar Right -->
-    <aside class="sidebar-right">
-      <h3>Chat Info</h3>
+    <!-- Right Side (optional info) -->
+    <aside class="messages-info">
       <div class="card">
-        <p><strong>Professor:</strong> Prof. Sen</p>
-        <p><strong>Subject:</strong> DSA</p>
-        <p><strong>Campus:</strong> Main</p>
+        <h3>Conversation Context</h3>
+        <p><strong>Course:</strong> DBMS</p>
+        <p><strong>Semester:</strong> 3rd</p>
+        <p><strong>Campus:</strong> All</p>
       </div>
-
-      <h3>Shared Files</h3>
       <div class="card">
-        <ul class="shared-list">
-          <li>DSA Notes – Unit 3</li>
-          <li>Recursion Practice Sheet</li>
+        <h3>Quick Actions</h3>
+        <ul class="compact-list">
+          <li>View DBMS syllabus</li>
+          <li>View assigned coursework</li>
+          <li>Upload assignment (future)</li>
         </ul>
       </div>
     </aside>
-
   </main>
-
 </body>
 </html>
