@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CollegeConnect – Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app-body">
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="logo">CollegeConnect</span>
+      <span class="campus-tag">Main Campus</span>
+    </div>
+    <div class="nav-center">
+      <input type="text" placeholder="Search people, projects, posts..." />
+    </div>
+    <div class="nav-right">
+      <a href="home.html">Home</a>
+      <a href="messages.html">Messages</a>
+      <a href="#">Notifications</a>
+      <a href="profile.html"><strong>Profile</strong></a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar-left">
+      <h3>Your Overview</h3>
+      <div class="card">
+        <p><strong>Name:</strong> Sagnik Ghosh</p>
+        <p><strong>Branch:</strong> CSE • 2nd Year</p>
+        <p><strong>Campus:</strong> Main Campus</p>
+        <p><strong>Attendance:</strong> 87%</p>
+      </div>
+
+      <h3>Quick Stats</h3>
+      <div class="card">
+        <p><strong>Projects:</strong> 3 active</p>
+        <p><strong>Events Attended:</strong> 7</p>
+        <p><strong>Followers:</strong> 42</p>
+        <p><strong>Following:</strong> 58</p>
+      </div>
+
+      <h3>Syllabus Progress</h3>
+      <div class="card">
+        <p>DSA: 6 / 10 units completed</p>
+        <div class="progress-bar"><div style="width:60%"></div></div>
+
+        <p>DBMS: 4 / 8 units completed</p>
+        <div class="progress-bar"><div style="width:50%"></div></div>
+
+        <p>OS: 2 / 6 units completed</p>
+        <div class="progress-bar"><div style="width:30%"></div></div>
+      </div>
+    </aside>
+
+    <!-- Center: Profile Content -->
+    <section class="feed">
+      <!-- Profile Header Card -->
+      <div class="card">
+        <div style="display:flex; gap:16px; align-items:center;">
+          <div style="
+            width:64px;
+            height:64px;
+            border-radius:999px;
+            background:#dbeafe;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-weight:700;
+            font-size:1.3rem;
+            color:#1d4ed8;">
+            SG
+          </div>
+          <div>
+            <h2 style="font-size:1.2rem; margin-bottom:4px;">Sagnik Ghosh</h2>
+            <p style="font-size:0.9rem; color:#4b5563;">
+              CSE • 2nd Year • Main Campus
+            </p>
+            <p style="font-size:0.85rem; color:#6b7280; margin-top:4px;">
+              Interested in AI/ML, Web Dev, and hackathons. Looking to collaborate on college projects.
+            </p>
+          </div>
+        </div>
+
+        <hr style="margin:12px 0; border:none; border-top:1px solid #e5e7eb;" />
+
+        <div style="display:flex; gap:24px; font-size:0.85rem;">
+          <div>
+            <p><strong>Attendance:</strong> 87%</p>
+            <p><strong>CGPA (mock):</strong> 8.4</p>
+          </div>
+          <div>
+            <p><strong>Section:</strong> CSE-B</p>
+            <p><strong>Roll No:</strong> 23CSE001</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Section -->
+      <div class="card">
+        <h3>Projects</h3>
+        <p style="font-size:0.8rem; color:#6b7280; margin-bottom:8px;">
+          Projects you’ve added to your profile. (Prototype – static data)
+        </p>
+
+        <div style="margin-top:8px;">
+          <div style="margin-bottom:10px;">
+            <p><strong>1. College Community App</strong> <span style="font-size:0.8rem; color:#10b981;">• Ongoing</span></p>
+            <p style="font-size:0.85rem; color:#4b5563;">
+              A tri-campus social + academic platform for students and teachers.
+            </p>
+            <div class="post-tags" style="margin-top:4px;">
+              <span>#React</span><span>#Django</span><span>#Prototype</span>
+            </div>
+          </div>
+
+          <hr style="border:none; border-top:1px solid #e5e7eb; margin:8px 0;" />
+
+          <div style="margin-bottom:10px;">
+            <p><strong>2. DSA Problem Tracker</strong> <span style="font-size:0.8rem; color:#10b981;">• Ongoing</span></p>
+            <p style="font-size:0.85rem; color:#4b5563;">
+              Tracks LeetCode problems, difficulty, and revision cycles for interview prep.
+            </p>
+            <div class="post-tags" style="margin-top:4px;">
+              <span>#Python</span><span>#LeetCode</span><span>#DSA</span>
+            </div>
+          </div>
+
+          <hr style="border:none; border-top:1px solid #e5e7eb; margin:8px 0;" />
+
+          <div>
+            <p><strong>3. Attendance Analyzer</strong> <span style="font-size:0.8rem; color:#6b7280;">• Completed</span></p>
+            <p style="font-size:0.85rem; color:#4b5563;">
+              Simple dashboard to visualize subject-wise attendance and shortage risk.
+            </p>
+            <div class="post-tags" style="margin-top:4px;">
+              <span>#DataViz</span><span>#Excel</span><span>#College</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Activity / Recent Posts -->
+      <div class="card">
+        <h3>Recent Activity</h3>
+        <ul style="margin-left:18px; font-size:0.85rem; margin-top:6px;">
+          <li>Posted about <strong>College Community App</strong> prototype 3 hours ago.</li>
+          <li>Commented on <strong>Hackathon 2025</strong> event: “Looking for a frontend teammate.”</li>
+          <li>Followed <strong>Prof. Mehta</strong> (OS, Tech Campus).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-right">
+      <h3>Links & Profiles</h3>
+      <div class="card">
+        <p><strong>LinkedIn</strong></p>
+        <p style="font-size:0.8rem; color:#3b82f6;">linkedin.com/in/sagnik-ghosh</p>
+
+        <p style="margin-top:6px;"><strong>GitHub</strong></p>
+        <p style="font-size:0.8rem; color:#3b82f6;">github.com/sagnik-ghosh</p>
+
+        <p style="margin-top:6px;"><strong>LeetCode</strong></p>
+        <p style="font-size:0.8rem; color:#3b82f6;">leetcode.com/sagnik_ghosh</p>
+      </div>
+
+      <h3>Connect with Teachers</h3>
+      <div class="card">
+        <p><strong>Prof. Sen</strong></p>
+        <p style="font-size:0.8rem; color:#6b7280;">DSA • Main Campus</p>
+        <button style="margin-top:6px; padding:6px 10px; border-radius:999px; border:none; background:#1d4ed8; color:white; font-size:0.8rem; cursor:pointer;">
+          Message
+        </button>
+      </div>
+
+      <div class="card">
+        <p><strong>Prof. Verma</strong></p>
+        <p style="font-size:0.8rem; color:#6b7280;">DBMS • All Campuses</p>
+        <button style="margin-top:6px; padding:6px 10px; border-radius:999px; border:none; background:#1d4ed8; color:white; font-size:0.8rem; cursor:pointer;">
+          Message
+        </button>
+      </div>
+
+      <h3>Suggested Students</h3>
+      <div class="card">
+        <p><strong>Riya Sharma</strong> • 3rd Year CSE</p>
+        <p style="font-size:0.8rem; color:#6b7280;">Tech Campus • Works on AI attendance system.</p>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
