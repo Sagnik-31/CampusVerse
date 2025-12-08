@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fusion – Messages</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body">
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="logo">CollegeConnect</span>
+      <span class="campus-tag">Main Campus</span>
+    </div>
+
+    <div class="nav-center">
+      <input type="text" placeholder="Search chats..." />
+    </div>
+
+    <div class="nav-right">
+      <a href="home.html">Home</a>
+      <a href="messages.html" class="active-nav">Messages</a>
+      <a href="#">Notifications</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- Chat List -->
+    <aside class="sidebar-left">
+      <h3>Chats</h3>
+      <div class="card">
+        <input class="chat-search" type="text" placeholder="Search by name..." />
+      </div>
+
+      <div class="chat-list card">
+        <div class="chat-item active-chat">
+          <p class="chat-name"><strong>Prof. Sen</strong></p>
+          <p class="chat-preview">DSA doubts for Unit 3?</p>
+        </div>
+
+        <div class="chat-item">
+          <p class="chat-name"><strong>Hackathon Team</strong></p>
+          <p class="chat-preview">Let’s finalize tech stack…</p>
+        </div>
+
+        <div class="chat-item">
+          <p class="chat-name"><strong>Riya Sharma</strong></p>
+          <p class="chat-preview">Can you review my idea?</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Chat Window -->
+    <section class="feed">
+
+      <div class="card chat-header">
+        <div>
+          <h2 class="chat-title">Chat with Prof. Sen</h2>
+          <p class="chat-subtitle">DSA Faculty • Replies within a day</p>
+        </div>
+
+        <p class="chat-status">Last seen 10 min ago</p>
+      </div>
+
+      <div class="card chat-box">
+
+        <div class="messages">
+
+          <div class="msg incoming">
+            <p class="msg-time">Yesterday • 9:32 PM</p>
+            <div class="msg-bubble incoming-bubble">
+              Hi Sagnik, please share your DSA doubts for Unit 3 here.
+            </div>
+          </div>
+
+          <div class="msg outgoing">
+            <p class="msg-time">Yesterday • 9:40 PM</p>
+            <div class="msg-bubble outgoing-bubble">
+              Good evening sir! I’m confused about merge sort and recursion.
+            </div>
+          </div>
+
+          <div class="msg incoming">
+            <p class="msg-time">Yesterday • 9:45 PM</p>
+            <div class="msg-bubble incoming-bubble">
+              I’ll take a doubt session tomorrow. Also check notes on divide-and-conquer.
+            </div>
+          </div>
+
+          <div class="msg outgoing">
+            <p class="msg-time">Today • 8:05 AM</p>
+            <div class="msg-bubble outgoing-bubble">
+              Thank you sir! I’ll be there.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Input Bar -->
+        <div class="chat-input">
+          <input type="text" placeholder="Type a message…" />
+          <button class="btn-primary">Send</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sidebar Right -->
+    <aside class="sidebar-right">
+      <h3>Chat Info</h3>
+      <div class="card">
+        <p><strong>Professor:</strong> Prof. Sen</p>
+        <p><strong>Subject:</strong> DSA</p>
+        <p><strong>Campus:</strong> Main</p>
+      </div>
+
+      <h3>Shared Files</h3>
+      <div class="card">
+        <ul class="shared-list">
+          <li>DSA Notes – Unit 3</li>
+          <li>Recursion Practice Sheet</li>
+        </ul>
+      </div>
+    </aside>
+
+  </main>
+
+</body>
+</html>
